@@ -1,0 +1,23 @@
+Rank,ProductID,ProductName,Price,QuantitySold,Revenue
+1,P013,Wireless Earbuds,89.00,230,20470.00
+2,P005,27-inch Monitor,189.00,95,17955.00
+3,P019,Tablet 10-inch,279.00,64,17856.00
+4,P004,Bluetooth Headphones,59.90,260,15574.00
+5,P002,Mechanical Keyboard,79.50,185,14707.50
+6,P014,Smart Watch,149.99,88,13199.12
+7,P008,External SSD 1TB,109.00,120,13080.00
+8,P009,Portable Power Bank,29.95,410,12279.50
+9,P003,USB-C Charger,19.99,520,10394.80
+10,P015,Gaming Chair,229.00,42,9618.00
+11,P021,Bluetooth Speaker,45.00,190,8550.00
+12,P010,Smartphone Case,12.50,680,8500.00
+13,P001,Wireless Mouse,24.99,340,8496.60
+14,P017,Wi-Fi Router,74.95,110,8244.50
+15,P020,Fitness Tracker,39.99,205,8197.95
+16,P006,Laptop Stand,34.75,210,7297.50
+17,P007,Webcam HD 1080p,49.99,145,7248.55
+18,P011,Screen Protector,8.99,750,6742.50
+19,P018,Flash Drive 64GB,11.25,590,6637.50
+20,P022,Printer Ink Set,36.80,155,5704.00
+21,P016,LED Desk Lamp,27.40,175,4795.00
+22,P012,HDMI Cable 2m,9.49,430,4080.70
